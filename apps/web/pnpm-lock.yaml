@@ -15,8 +15,8 @@ importers:
         specifier: 14.0.0
         version: 14.0.0
       html-to-image:
-        specifier: 1.11.13
-        version: 1.11.13
+        specifier: 2.3.7
+        version: 2.3.7
       jsqr:
         specifier: ^1.4.0
         version: 1.4.0
@@ -942,8 +942,8 @@ packages:
   hookified@2.2.0:
     resolution: {integrity: sha512-p/LgFzRN5FeoD3DLS6bkUapeye6E4SI6yJs6KetENd18S+FBthqYq2amJUWpt5z0EQwwHemidjY5OqJGEKm5uA==}
 
-  html-to-image@1.11.13:
-    resolution: {integrity: sha512-cuOPoI7WApyhBElTTb9oqsawRvZ0rHhaHwghRLlTuffoD1B2aDemlCruLeZrUIIdvG7gs9xeELEPm6PhuASqrg==}
+  html-to-image@2.3.7:
+    resolution: {integrity: sha512-NfV7eI/k7OY74EWoHKBr6xF/k9acRUTCcDhF5VtXtV1sH9zXthUDZIk9vxWYi5OyQf2v7hqzQugdtbmkaFo/yQ==}
 
   ignore@5.3.2:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
@@ -2349,7 +2349,7 @@ snapshots:
 
   hookified@2.2.0: {}
 
-  html-to-image@1.11.13: {}
+  html-to-image@2.3.7: {}
 
   ignore@5.3.2: {}
 
